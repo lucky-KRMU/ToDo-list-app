@@ -4,7 +4,7 @@
     font-family: poppins;
 }
 body{
-    background: linear-gradient(rgb(220, 250, 220),green);
+    background: linear-gradient(pink,rgb(241, 148, 163),purple);
     height: 100vh;
     width: 100vw;
     display: flex;
@@ -17,8 +17,8 @@ form{
     justify-self: flex-start;
     width: 50vw;
     height: 10vh;
-    outline: 5px solid green;
-    background-color: rgb(240, 255, 243);
+    outline: 5px solid purple;
+    background-color: rgb(255, 240, 254);
     border-radius: 2vmin;
     display: flex;
     justify-content: center;
@@ -27,25 +27,25 @@ form{
     font-size: 1.5vw;
 }
 form button{
-    background-color: green;
+    background-color: plum;
     border-radius: 1vmin;
     padding: 1vh 1vw;
     color: white;
     font-family:poppins,'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 1.5vw;
     cursor: pointer;
-    border: 2px solid rgb(0, 83, 0);
+    border: 2px solid plum;
     transition-duration: 200ms;
 }
 form button:hover{
-    background-color: rgb(0, 102, 0);
-    border: 2px solid rgb(4, 139, 4);
+    background-color: purple;
+    border: 2px solid plum;
 }
 form input{
     font-size: 1.5vw;
     padding: 1vh 1vw;
     outline: none;
-    background-color: rgb(248, 255, 250);
+    background-color: rgb(255, 248, 254);
     border: none;
 }
 
@@ -64,7 +64,7 @@ form input{
     padding: 2vh 2vw;
     /* overflow-y: scroll; */
     overflow-x: hidden;
-
+    box-shadow: 1vw 1vw 1vw rgba(0, 0, 0, 0.5);
 }
 
 .task{
@@ -73,7 +73,7 @@ form input{
     align-items: center;
     margin: 1vh 2vw;
     gap: 5vw;
-    background-color: greenyellow;
+    background-color: plum;
     width: 100%;
     text-align: center;
     box-sizing: border-box;
@@ -84,11 +84,11 @@ form input{
 }
 .del, .edit {
     padding: 1vh 1vw;
-    background-color: green;
+    background-color: purple;
     font-size: 1.3vw;
     color: white;
     border-radius: 20%;
     font-weight: 500;
     cursor: pointer;
-    border: 2px solid green;
+    border: 2px solid purple;
 }
