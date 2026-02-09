@@ -1,9 +1,7 @@
 let form = document.querySelector('form');
 let inputTask = document.getElementById('event');
-let taskListDOM = document.querySelector('.list');
+let taskListDOM = document.getElementById('list');
 
-let edit = document.querySelectorAll('.edit');
-let del = document.querySelectorAll('.del');
 
 let taskList = []; // making the task list
 
@@ -18,8 +16,8 @@ const populate = () => {
         <div class="task" id=${index}>
             <h4>${task.task}</h4>
             <div class="btn-cls">
-                <button class="edit">&#9998;</button>
-                <button class="del">&#128465;</button>
+                <button class="edit" data-edit="${index}">&#9998;</button>
+                <button class="del" data-del="${index}">&#128465;</button>
             </div>
         </div> 
         
@@ -42,6 +40,21 @@ form.addEventListener('submit', (e)=>{
 })
 
 
+taskListDOM.addEventListener('click', (e)=>{
+    
+    if (e.target.classList.contains('del')){
+        const index = e.target.dataset.del;
+        // console.log(index);
+        taskList.splice(index, 1);
+    }
+    if (e.target.classList.contains('edit')){
+        let intput = prompt("Enter the new Task");
+        const index = e.target.dataset.edit;
+        taskList[index]['task'] = intput;
+        // console.log(index);
+    }
+    populate();
 
+})
 
 
