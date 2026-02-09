@@ -25,6 +25,7 @@ form{
     align-items: center;
     gap: 2vmin;
     font-size: 1.5vw;
+    box-shadow: 1vw 1vw 1vw rgba(0, 0, 0, 0.5);
 }
 form button{
     background-color: plum;
